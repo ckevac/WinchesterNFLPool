@@ -1500,7 +1500,7 @@
                                                     </div>
                                                     <div className="text-right">
                                                         <div className="flex items-baseline justify-end gap-2">
-                                                            <p className="text-2xl font-black italic text-blue-500">{((leaderboardTab === 'WEEKLY' ? player.weeklyAcc : player.overall) * 100).toFixed(0)}%</p>
+                                                            <p className="text-2xl font-black italic text-blue-500">{leaderboardTab === 'WEEKLY' ? (player.weeklyAcc * 100).toFixed(0) : (player.overall * 100).toFixed(2)}%</p>
                                                             {leaderboardTab === 'WEEKLY' && player.weeklyClosed !== null && (
                                                                 <p className="text-xs font-black text-slate-500">({player.weeklyCorrect}/{player.weeklyClosed})</p>
                                                             )}
